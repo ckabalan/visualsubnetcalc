@@ -1,0 +1,48 @@
+{
+  "name": "Subnet Canvas",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [8080, 8443],
+  "portsAttributes": {
+    "8080": {
+      "label": "HTTP Dev Server",
+      "onAutoForward": "notify"
+    },
+    "8443": {
+      "label": "HTTPS Dev Server (tests)",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "cd src && npm install && npx playwright install --with-deps",
+  "postStartCommand": "cd src && npm run setup:certs 2>/dev/null || true",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-playwright.playwright",
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "ecmel.vscode-html-css",
+        "stylelint.vscode-stylelint",
+        "EditorConfig.EditorConfig",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "[javascript]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        },
+        "[html]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        },
+        "[css]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        },
+        "playwright.reuseBrowser": false
+      }
+    }
+  }
+}

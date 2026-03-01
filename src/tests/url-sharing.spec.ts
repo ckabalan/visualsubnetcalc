@@ -16,8 +16,8 @@ test('Default URL Share', async ({ page }) => {
 test('Default URL Render', async ({ page }) => {
   // This should match default-homepage.spec.ts
   await page.goto('/index.html?c=1N4IgbiBcIEwgNCARlEBGADAOm7g9GgGwIgDOUoGA5hQL71A');
-  await expect(page).toHaveTitle(/Visual Subnet Calculator/);
-  await expect(page.getByRole('heading')).toContainText('Visual Subnet Calculator');
+  await expect(page).toHaveTitle(/Subnet Canvas/);
+  await expect(page.getByRole('heading')).toContainText('Subnet Canvas');
   await expect(page.getByLabel('Network Address')).toHaveValue('10.0.0.0');
   await expect(page.getByLabel('Network Size')).toHaveValue('16');
   await expect(page.locator('#useableHeader')).toContainText('Usable IPs');
