@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Rebranded to **Subnet Canvas** (domain: subnetcanvas.com)
-- Updated GitHub links throughout to abunnyuk/visualsubnetcalc
+- Updated GitHub links throughout to abunnyuk/subnetcanvas
 - Docker image name changed from repo-derived to `subnetcanvas`
 - About modal reframed: upstream ckabalan/visualsubnetcalc attribution moved to Credits section
 - Copilot instructions updated to minimal custom-instructions.md

@@ -14,8 +14,8 @@ This guide covers everything needed to set up a local development environment, m
 
 ```bash
 # Clone the repository
-git clone https://github.com/abunnyuk/visualsubnetcalc.git
-cd visualsubnetcalc
+git clone https://github.com/abunnyuk/subnetcanvas.git
+cd subnetcanvas
 
 # Use the correct Node.js version
 nvm use

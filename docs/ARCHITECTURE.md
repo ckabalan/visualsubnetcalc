@@ -9,7 +9,7 @@ Subnet Canvas is a **vanilla HTML/CSS/JavaScript single-page application (SPA)**
 ## Directory Structure
 
 ```
-visualsubnetcalc/
+subnetcanvas/
 ├── dist/                        # Built and authored application files (served directly)
 │   ├── index.html               # Main SPA entry point
 │   ├── 404.html                 # Custom 404 page

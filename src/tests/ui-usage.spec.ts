@@ -26,8 +26,6 @@ test("CIDR Input Paste", async ({ page }) => {
     clipboardData.setData(dataType, data);
     const clipboardEvent = new ClipboardEvent("paste", {
       clipboardData,
-      dataType,
-      data,
     });
     formEl.dispatchEvent(clipboardEvent);
   });

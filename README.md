@@ -53,8 +53,8 @@ The following tenets drive all design decisions. New features and pull requests 
 See the [Development Guide](docs/DEVELOPMENT.md) for local setup instructions.
 
 ```shell
-git clone https://github.com/abunnyuk/visualsubnetcalc.git
-cd visualsubnetcalc
+git clone https://github.com/abunnyuk/subnetcanvas.git
+cd subnetcanvas
 nvm use
 cd src && npm install && npm run build && npm start
 ```
